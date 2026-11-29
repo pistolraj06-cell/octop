@@ -1,0 +1,7 @@
+id: jira-bot
+version: 0.3.0
+name: Jira Bot
+description: Jira Cloud tools with discovery, verification, issue types, links, sprints and epics. Write tools are blocked unless enabled.
+icon: "🗂️"
+kind: tool
+entry: main.py
